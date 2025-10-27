@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Compteur de texte</title>
+  <link rel="stylesheet" href="pagedacc.css">
+  <link rel="stylesheet" href="pagedacc.js">
+  
+</head>
+<body>
+
+  <button id="modeBtn">🌙</button>
+
+  <h1>Petit compteur de texte</h1>
+  <p>Compte les caractères, mots et phrases</p>
+
+  <textarea id="myText" placeholder="Écris ici..."></textarea><br>
+
+  <label>
+    <input type="checkbox" id="noSpaces"> Ignorer les espaces
+  </label>
+
+  <div class="results">
+    <div class="result">
+      <div class="box purple" id="charNum">0</div>
+      <div class="label">Caractères</div>
+    </div>
+    <div class="result">
+      <div class="box yellow" id="wordNum">0</div>
+      <div class="label">Mots</div>
+    </div>
+    <div class="result">
+      <div class="box orange" id="sentNum">0</div>
+      <div class="label">Phrases</div>
+    </div>
+  </div>
+
+  <div class="density">
+    <h3>Densité de lettres</h3>
+    <div id="bars"></div>
+  </div>
+
+  
+</body>
+</html>

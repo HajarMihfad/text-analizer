@@ -1,0 +1,98 @@
+
+    body {
+      background-color: #111;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+      padding: 20px;
+    }
+
+    #modeBtn {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      background-color: gray;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      padding: 5px 10px;
+      cursor: pointer;
+    }
+
+    .light-mode {
+      background-color: white;
+      color: black;
+    }
+
+    .light-mode textarea {
+      background-color: #eee;
+      color: black;
+    }
+
+    textarea {
+      width: 80%;
+      height: 100px;
+      margin-top: 20px;
+      border-radius: 6px;
+      padding: 10px;
+      font-size: 15px;
+      resize: none;
+    }
+
+    .results {
+      display: flex;
+      justify-content: center;
+      margin-top: 20px;
+      gap: 20px;
+    }
+
+    .box {
+      width: 90px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      border-radius: 6px;
+      font-size: 20px;
+      font-weight: bold;
+      color: black;
+    }
+
+    .purple { background-color: #a78bfa; }
+    .yellow { background-color: #facc15; }
+    .orange { background-color: #fb923c; }
+
+    .label {
+      font-size: 13px;
+      margin-top: 5px;
+      color: #aaa;
+    }
+
+    .result {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .density {
+      margin-top: 30px;
+      text-align: left;
+      width: 80%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .bar {
+      height: 10px;
+      background-color: #555;
+      border-radius: 5px;
+      margin-bottom: 8px;
+    }
+
+    .bar span {
+      display: block;
+      height: 100%;
+      background-color: #a78bfa;
+    }
+
+  
